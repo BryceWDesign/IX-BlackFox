@@ -16,7 +16,16 @@ from ix_blackfox.engineering.verification import assess
 from ix_blackfox.verification.proof import verify_bundle
 
 from .conftest import FIRST, OP, Client, future
-from .test_verification import assessment, change, complete, contract, enable, evidence, one, review
+from .test_verification import (
+    assessment,
+    change,
+    complete,
+    contract,
+    enable,
+    evidence,
+    one,
+    review,
+)
 
 
 def test_zero_advisory_becomes_wave19_proposal_not_authorization(system: Client, tmp_path: Path) -> None:

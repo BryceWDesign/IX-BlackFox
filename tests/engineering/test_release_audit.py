@@ -8,7 +8,6 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
-
 from examples.wave20.verify_design_campaign import verify
 from scripts.audit_wave20_release import verify_tree, verify_zip
 
@@ -22,7 +21,9 @@ def make_zip(path: Path, manifest: str, *, payload: bytes = b'good', extra: str 
         archive.writestr('release/FILE_MANIFEST.json', manifest)
         archive.writestr('release/payload.txt', payload)
         if extra is not None:
-            archive.writestr(extra, b'extra')
+            info = zipfile.ZipInfo(extra)
+            info.filename = extra
+            archive.writestr(info, b'extra')
 
 
 def test_exact_zip_integrity_and_extra_members(tmp_path: Path) -> None:

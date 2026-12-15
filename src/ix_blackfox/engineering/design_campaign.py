@@ -135,6 +135,9 @@ def campaign() -> dict[str, Any]:
         report = discover(source, pool, audits, roots)
         hold = points[72:]
         model = report['candidate']
+        proposal: dict[str, Any] | None
+        assessment: dict[str, Any] | None
+        shifted: dict[str, Any] | None
         if report['promoted']:
             proposal = propose_design(report, spec)
             assessment = verify_design(report, spec, proposal, reference)

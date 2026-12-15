@@ -12,9 +12,16 @@ from copy import deepcopy
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
+from cryptography.hazmat.primitives.asymmetric.ed25519 import (
+    Ed25519PrivateKey,
+    Ed25519PublicKey,
+)
 
-from ix_blackfox.authority_crypto.encoding import MAX_DOCUMENT_BYTES, digest, strict_json
+from ix_blackfox.authority_crypto.encoding import (
+    MAX_DOCUMENT_BYTES,
+    digest,
+    strict_json,
+)
 from ix_blackfox.engineering.contracts import Observation
 from ix_blackfox.engineering.registry import AdvisoryRegistry, operator_decision
 

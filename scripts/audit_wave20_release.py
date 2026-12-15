@@ -89,7 +89,7 @@ def verify_zip(path: Path) -> int:
         if not 2 <= len(members) <= MAX_FILES + 1:
             raise ValueError('invalid ZIP member count')
         for member in members:
-            _safe_path(member.filename)
+            _safe_path(member.orig_filename)
             mode = stat.S_IFMT(member.external_attr >> 16)
             if member.is_dir() or mode not in (0, stat.S_IFREG) or member.flag_bits & 1:
                 raise ValueError('nonregular or encrypted ZIP member')

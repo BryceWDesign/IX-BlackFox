@@ -10,7 +10,12 @@ from typing import Any
 
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 
-from ix_blackfox.authority_crypto.encoding import MAX_DOCUMENT_BYTES, canonical_bytes, digest, strict_json
+from ix_blackfox.authority_crypto.encoding import (
+    MAX_DOCUMENT_BYTES,
+    canonical_bytes,
+    digest,
+    strict_json,
+)
 from ix_blackfox.engineering.contracts import Observation
 from ix_blackfox.engineering.verification import accept, assessment_body
 

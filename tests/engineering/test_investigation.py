@@ -4,7 +4,6 @@ from copy import deepcopy
 
 from ix_blackfox.engineering.investigation import Probe, investigate, verify_evidence
 
-
 PROBES = (Probe('uninformative', 1, 0.1), Probe('distinguish', 1, 0.1))
 MODELS = {'a': {'uninformative': 0., 'distinguish': 1.}, 'b': {'uninformative': 0., 'distinguish': 2.}}
 

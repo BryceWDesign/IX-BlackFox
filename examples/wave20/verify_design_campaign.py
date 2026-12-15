@@ -72,7 +72,7 @@ def verify(report: dict[str, Any]) -> dict[str, int]:
             raise ValueError('representation failed replay')
         proposal = propose_design(discovery, spec)
         assessment = verify_design(discovery, spec, proposal, reference)
-        shifted = verify_design(discovery, spec, proposal, lambda p: reference(p) + 1)
+        shifted = verify_design(discovery, spec, proposal, lambda p, ref=reference: ref(p) + 1)
         if (proposal != run['proposal'] or assessment != run['assessment']
                 or shifted != run['regime_change_control'] or not assessment['accepted']
                 or shifted['accepted'] or run['oracle'] != reference_study(spec, reference)):

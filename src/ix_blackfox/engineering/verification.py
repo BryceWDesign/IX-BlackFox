@@ -5,7 +5,10 @@ from itertools import product
 from typing import Any
 
 from cryptography.exceptions import InvalidSignature
-from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
+from cryptography.hazmat.primitives.asymmetric.ed25519 import (
+    Ed25519PrivateKey,
+    Ed25519PublicKey,
+)
 
 from ix_blackfox.authority_crypto.encoding import canonical_bytes, digest
 from ix_blackfox.engineering.contracts import Observation
