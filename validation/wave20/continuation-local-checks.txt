@@ -1,0 +1,8 @@
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Python 3.11 grammar parse: 794 files
+Workflow YAML parse: 16 files
+Previous candidate manifest: 1301 verified
+Original BlackFox manifest: 894 verified
+Original Zero manifest: 1263 verified
+Zero runtime: 191 byte-identical files
+Grammar and YAML parsing do not substitute for execution on Python 3.11 or CI.

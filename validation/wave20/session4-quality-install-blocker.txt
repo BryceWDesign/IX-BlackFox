@@ -1,0 +1,5 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+ERROR: Could not find a version that satisfies the requirement ruff<0.6,>=0.5 (from versions: none)
+ERROR: No matching distribution found for ruff<0.6,>=0.5
+
+Direct official Ruff 0.5.7 wheel retrieval from files.pythonhosted.org via available download mechanism failed too. No local Ruff/Mypy result. Existing gates retained.

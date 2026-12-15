@@ -1,0 +1,11 @@
+{
+  "adaptive_correct": 12,
+  "adaptive_cost": 12,
+  "adaptive_wrong": 0,
+  "cases": 12,
+  "comparator_cases": 48,
+  "fixed_correct": 0,
+  "fixed_cost": 12,
+  "heldout_pass": 12,
+  "zero_comparator_correct": 48
+}

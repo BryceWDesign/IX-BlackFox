@@ -1,4 +1,26 @@
+## Wave 20 licensing update (0.8.0)
+
+- Introduce the IX-BlackFox Source-Available Commercial License v2.0: free institutional and individual non-production evaluation, private modifications, benchmarking and sandbox integration; negotiated operational, service and redistribution rights.
+- Add BlackFox-specific component permissions for owner-controlled IX-Zero and IX-Sally material, effective upon authorized publication; retain original licenses, earlier Apache-2.0 and MIT rights, and all runtime source.
+- Align README, commercial terms, attribution, package notices and release verification. No software version change or production-readiness claim.
+
+## Wave 20 final planned-session release engineering (0.8.0)
+
+- Add exact release inventory validation, installed-wheel payload and RECORD auditing, numeric evidence replay and adversarial release tests.
+- Extend the Wave 20 CI matrix and add a release-evidence job; retain original lint/type gates.
+- Document the master-directive acceptance audit and unresolved external/scientific requirements. No version change.
+
 # Changes
+
+## 0.8.0, Wave 20 release candidate
+
+Retain Wave 19 and integrate the byte-preserved IX-Zero v10 research runtime. Add bounded procedure acquisition, detached exhaustive binary assessment, distinct operator admission, durable quarantine, subprocess data adapter, optional neural interoperability, thermal investigation and a Wave 19 verification-contract handoff. Scope and unresolved acceptance criteria are recorded in the Wave 20 development contract. Continuation: independently replay signed assessment coverage, admit static instrument and raw-tree programs, expose reciprocal repair and retained contexts, enforce signed current-epoch cognitive operation permits at the gateway, preserve independently authorized rollback, add finite adaptive hypothesis testing and a three-domain synthetic campaign, apply Linux worker resource limits and provide an optional no-network container backend. No version change.
+
+Further continuation (session 1): connect the retained Zero representation-growth learner to an integer engineering evidence interface; add a separate closed arithmetic interpreter, constrained robust design enumeration, Pareto selection, independent reference replay and strong conventional nonlinear regression controls. Authored thermal, electrical and mechanical examples retain search failures and reject extrapolated reference changes. Numeric results are advisory-only; no new operational privileges.
+
+Further continuation (session 2): expose budgeted frozen-bank acquisition rounds and a bounded host-scoped retry scheduler; retain causal dependency ablation, raw observation replay and an exact adaptive conventional baseline. Add separately attributed conventional recovery proposals from failed acquisition receipts, preserving the original candidate and requiring new independent signed assessment. The authored two-layout campaign exposes a persistent width-two synthesis failure and higher cumulative acquisition cost. No additional authority and no version change.
+
+Further continuation (session 3): add separately signed and independently replayed contradiction findings, atomic whole-snapshot revocation with persistent known-lineage denial, fail-closed gateway registry opening, bounded stdout/stderr capture, named-container cleanup requests and local adversarial/fault/concurrency tests. Preserve independently authorized Wave 19 recovery. No version change or production-security claim.
 
 ## 0.7.0, Wave 19, 2026-11-06
 

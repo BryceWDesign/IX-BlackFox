@@ -20,7 +20,7 @@ Today, BlackFox provides a live MCP/API enforcement boundary with federated work
 
 ---
 
-## Current release · 0.7.0, Wave 19 Closed-Loop Verification
+## Closed-loop verification · Wave 19 foundation retained in v0.8.0
 
 Governed operations can bind a versioned change and explicit acceptance criteria to the plan, human approval, and signed dispatch authorization. After dispatch, an independent collector reads actual provider state. Configured test and simulation criteria must also pass on current signed evidence before a dependent step or verified closure can proceed.
 
@@ -29,6 +29,32 @@ The gateway retains evidence failures across restart. A separately approved reme
 See the [verification contract](docs/wave19-closed-loop-verification.md), [executable example](examples/wave19/README.md), [validation report](VALIDATION_REPORT.md), and [Windows setup](WINDOWS_SETUP.md).
 
 ---
+
+## Evaluate without a contract
+
+Free institutional and individual evaluation includes non-production testing,
+private modifications, sandbox integration, funded research and benchmarking.
+Operational deployment, commercial services and redistribution beyond the
+express evaluation grant require a negotiated license. BlackFox is source-available,
+not OSI-approved open source. See [LICENSE](LICENSE), [component permissions](LICENSE-COMPONENTS.md)
+and [commercial engagement](COMMERCIAL.md). [Contact Bryce Lovell](https://www.linkedin.com/in/brycewdesign/)
+for operational licensing, paid integration or partnership discussions.
+
+## Try the local closed-loop proof
+
+From the extracted repository root with Python 3.11 or newer:
+
+```console
+python -m pip install -e .
+python examples/wave19/run.py --output wave19-proof
+```
+
+The loopback demonstration exercises a successful change, a provider that
+acknowledges a requested change but applies different state, blocked verified
+closure, and independently authorized rollback. It needs no live customer
+system or external AI model. See the [example instructions](examples/wave19/README.md)
+for the offline verification command and evidence freshness limits. No agreement
+is needed for this non-production evaluation.
 
 ## What BlackFox does
 
@@ -409,6 +435,20 @@ The individual architecture and validation documents retain the detailed contrac
 
 ---
 
+## Wave 20 · 0.8.0 release candidate — High-Consequence Engineering Intelligence Fabric
+
+Wave 20 integrates the IX-Zero v10.0.0 research runtime with BlackFox's existing authority and verification layers. It demonstrates bounded evidence-led capability acquisition, cumulative reuse of learned procedures, separate signed advisory verification and operator admission, a thermal simulation comparison, and a real local Wave 19 proposal-to-verified-closure path. The cognitive learner has no operational dispatch credentials. The continuation adds exact-plan cognitive permits with epoch enforcement at dispatch, verified reciprocal repair, conditional observation-procedure acquisition, budgeted multi-domain simulation, and a hardened optional container path. The original control plane remains independently usable. See [operator setup and hardening](docs/wave20-hardening.md).
+
+The next continuation adds bounded integer representation discovery from observations, independently replayed multiobjective configuration synthesis, and an extrapolated three-domain simulation campaign. See [numeric representation and design](docs/wave20-numeric-design.md) for its results and limitations.
+
+The cumulative development continuation adds budgeted frozen-bank acquisition rounds, bounded retries, a strong adaptive conventional baseline, and separately assessed conventional recovery from failed acquisition evidence. See [cumulative development](docs/wave20-cumulative-development.md).
+
+The security continuation adds verifier-signed contradiction revocation across admitted hybrid snapshots, durable denial of known invalidated lineage, fail-closed registry opening, bounded subprocess output and tested local dispatch/revocation ordering. See [monitoring and operational security](docs/wave20-monitoring-security.md).
+
+The final planned engineering session adds exact ZIP/Git inventory verification, wheel payload and RECORD audit, independent replay of retained numerical and signed evidence, and the [final acceptance audit](docs/wave20-final-acceptance.md). All four planned sessions are complete as a bounded research candidate; outstanding scientific and external release gates remain explicit.
+
+See the [Wave 20 technical contract](docs/wave20-engineering-intelligence.md), [development acceptance status](docs/wave20-development-contract.md), and [publication review](docs/wave20-publication-review.md). This is a research release candidate, not a demonstration of AGI or general engineering competence. It is not yet verified on GitHub Actions.
+
 ## What IX-BlackFox is not
 
 IX-BlackFox is not:
@@ -455,13 +495,16 @@ They do not constitute certification, accreditation, conformity, an ATO, a cATO,
 
 ## License and use
 
-IX-BlackFox is source-available for technical evaluation under the repository license.
+The [IX-BlackFox Source-Available Commercial License v2.0](LICENSE) permits
+no-fee evaluation by individuals and institutions, including funded research,
+private modification, benchmarking and non-production integration. Operational
+use, commercial services and redistribution beyond the express evaluation and
+platform grants require separate written terms. The integrated components are
+covered by the [BlackFox-specific grant](LICENSE-COMPONENTS.md) upon authorized
+publication. Previously granted Apache-2.0 and MIT rights remain intact.
 
-Unless a separate written commercial license says otherwise, public visibility does not grant permission for commercial use, production use, hosted-service use, contractor use, funded operational use, derivative operational use, procurement use, or resale.
-
-See [LICENSE](LICENSE) for the controlling terms.
-
-See [COMMERCIAL.md](COMMERCIAL.md) for commercial-use information.
+This is source-available, not OSI-approved open source. See [commercial licensing](COMMERCIAL.md)
+for examples and contact details, and [NOTICE](NOTICE.md) for precedence and provenance.
 
 ---
 

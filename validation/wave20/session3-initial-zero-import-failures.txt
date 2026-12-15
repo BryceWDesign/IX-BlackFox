@@ -1,0 +1,78 @@
+........................................................................ [  9%]
+........................................................................ [ 19%]
+........................................................................ [ 29%]
+................................................................. [ 38%]
+.........F.............................................................. [ 48%]
+...........................................................F............ [ 57%]
+..................................................................F... [ 67%]
+........................................................................ [ 77%]
+.....................F.................................................. [ 87%]
+........................................................................ [ 96%]
+......................                                                   [100%]
+=================================== FAILURES ===================================
+____________ RelationalGridTests.test_external_worker_and_workspace ____________
+
+self = <test_grid_relational.RelationalGridTests testMethod=test_external_worker_and_workspace>
+
+    def test_external_worker_and_workspace(self):
+        train=[[[1,0],[0,1]],[[0,2,2],[2,0,0]],[[3,0],[3,3]]];x=[[0,5],[5,0],[5,5]]
+        w=ResearchWorkspace();r=w.execute({'command':'grid_relational','train':[(g,mask(g)) for g in train],'inputs':[x]});self.assertEqual(r['predictions'][0],tuple(map(tuple,mask(x))))
+        with tempfile.TemporaryDirectory() as d:
+            Path(d,'task.json').write_text(json.dumps({'train':[{'input':g,'output':mask(g)} for g in train],'test':[{'input':x,'output':mask(x)}]}),encoding='utf-8')
+>           r=evaluate(d,budget=5000,modes=('relational',));self.assertEqual(r['summary']['relational']['exact_tasks'],1)
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: 0 != 1
+
+tests/test_grid_relational.py:36: AssertionError
+____ CreativeReframeTests.test_frozen_selection_before_contents_and_worker _____
+
+self = <test_inventive.CreativeReframeTests testMethod=test_frozen_selection_before_contents_and_worker>
+
+    def test_frozen_selection_before_contents_and_worker(self):
+        from tools.frozen_arc import selection,evaluate
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td);task={'train':[{'input':[[1,2,3]],'output':[[3,2,1]]},{'input':[[4,5]],'output':[[5,4]]}],'test':[{'input':[[6,7,8]],'output':[[8,7,6]]}]}
+            for name in ('testa','testb','007bbfb7'):(p/(name+'.json')).write_text('unparsed')
+            sel=selection(p,2,71,1000);self.assertEqual(set(sel['ids']),{'testa','testb'})
+            for name in ('testa','testb'):(p/(name+'.json')).write_text(json.dumps(task))
+>           r=evaluate(p,sel);self.assertEqual(len(r['rows']),6);self.assertEqual(r['summary']['enumerator']['abstentions'],2);self.assertEqual(r['summary']['objects']['exact_tasks'],2);self.assertEqual(r['summary']['relational']['exact_tasks'],2);self.assertTrue(all(v['errors']==0 for v in r['summary'].values()))
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: 0 != 2
+
+tests/test_inventive.py:145: AssertionError
+_________ GroundingTests.test_cli_stream_real_process_and_host_denial __________
+
+self = <test_predictive_grounding.GroundingTests testMethod=test_cli_stream_real_process_and_host_denial>
+
+    def test_cli_stream_real_process_and_host_denial(self):
+        commands=[{'command':'begin','key':'cli','actions':A,'seed':4,'probes':12},
+                  {'command':'learn','grant':{'queries':1000,'actions':20000,'work':200000,'horizon':28}}]
+        expected=[]
+        def cb(w):expected.append(w);return trace(w)
+        s=Session(cb);s.execute(commands[0]);r=s.execute(commands[1]);self.assertEqual(r['status'],'candidate')
+        inputs=commands+[{'observations':trace(w)} for w in expected]+[{'command':'freeze'},{'command':'audit','receipts':[]},{'command':'predict','history':[]}]
+        p=subprocess.run([sys.executable,'-m','ix_zero.grounding_cli'],input=''.join(json.dumps(v)+'\n' for v in inputs),text=True,encoding='utf-8',capture_output=True,timeout=30)
+>       self.assertEqual(p.returncode,0,p.stderr);rows=[json.loads(line) for line in p.stdout.splitlines()]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: 1 != 0 : /opt/pyvenv/bin/python: Error while finding module specification for 'ix_zero.grounding_cli' (ModuleNotFoundError: No module named 'ix_zero')
+
+tests/test_predictive_grounding.py:220: AssertionError
+__________________ GridTests.test_external_worker_and_scoring __________________
+
+self = <test_research_completion.GridTests testMethod=test_external_worker_and_scoring>
+
+    def test_external_worker_and_scoring(self):
+        train=[{'input':[[1,2,3],[4,5,6]],'output':[[3,2,1],[6,5,4]]},{'input':[[0,4,7],[2,5,1]],'output':[[7,4,0],[1,5,2]]}]
+        with tempfile.TemporaryDirectory() as d:
+            Path(d,'fixture.json').write_text(json.dumps({'train':train,'test':[{'input':[[2,3,4],[5,6,7]],'output':[[4,3,2],[7,6,5]]}]}),encoding='utf-8')
+>           r=evaluate(d,budget=100,modes=('original',));self.assertEqual(r['summary']['original']['exact_tasks'],1);self.assertEqual(r['summary']['original']['execution_errors'],0)
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: 0 != 1
+
+tests/test_research_completion.py:113: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_grid_relational.py::RelationalGridTests::test_external_worker_and_workspace - AssertionError: 0 != 1
+FAILED tests/test_inventive.py::CreativeReframeTests::test_frozen_selection_before_contents_and_worker - AssertionError: 0 != 2
+FAILED tests/test_predictive_grounding.py::GroundingTests::test_cli_stream_real_process_and_host_denial - AssertionError: 1 != 0 : /opt/pyvenv/bin/python: Error while finding module specification for 'ix_zero.grounding_cli' (ModuleNotFoundError: No module named 'ix_zero')
+FAILED tests/test_research_completion.py::GridTests::test_external_worker_and_scoring - AssertionError: 0 != 1
+4 failed, 729 passed, 9 subtests passed in 260.67s (0:04:20)

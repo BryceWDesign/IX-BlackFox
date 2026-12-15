@@ -1,0 +1,12 @@
+{
+  "schema": "wave20.neural-comparison.v1",
+  "steps_per_backend": 100,
+  "training_rows_per_backend": 400,
+  "seed": 20,
+  "custom_correct": 2,
+  "torch_correct": 2,
+  "max_logit_difference": 2.0816681711721685e-17,
+  "conventional_truth_table_correct": 4,
+  "authorization": false,
+  "scope": "finite XOR interoperability; not independent generalization"
+}

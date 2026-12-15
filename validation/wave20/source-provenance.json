@@ -1,0 +1,10 @@
+{
+  "IX-BlackFox-main.zip": "0174de8682b3f726582644228b626170adce9bac98fb675d65519324730f4797",
+  "IX-Zero-v10.0.0(1).zip": "d7cb0d8ef09c933b8107c8c3f1b14b9a0e228d3ac24c108c004390c0b28ee4d3",
+  "blackfox_original_manifest_entries_verified": 894,
+  "zero_original_manifest_entries_verified": 1263,
+  "zero_runtime_files_retained_byte_for_byte": 191,
+  "zero_version": "10.0.0",
+  "blackfox_candidate_version": "0.8.0",
+  "zero_raw_campaign_scope": "Full historical raw results are not copied; original archive retained by author. Selected summaries, original manifest, docs, tools and tests retained."
+}

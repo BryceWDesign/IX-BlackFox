@@ -1,224 +1,179 @@
-IX-BlackFox Source-Available Evaluation License v1.0
+IX-BlackFox Source-Available Commercial License v2.0
+Copyright (c) 2026 Bryce Lovell. All rights reserved except as expressly granted.
 
-Copyright (c) 2026 Bryce Lovell. All rights reserved.
+1. Scope and definitions
 
-This license governs the IX-BlackFox software, documentation, examples,
-configuration files, tests, project materials, and related repository content
-published with this license, except for third-party components that are
-separately identified and governed by their own license terms.
+"Licensor" means Bryce Lovell. "You" means the individual or legal entity
+exercising rights under this license. "Covered Software" means the original
+IX-BlackFox software, documentation, tests, examples and other copyrightable
+materials distributed by Licensor under this license, and the specific
+integrated components expressly covered by LICENSE-COMPONENTS.md. It includes
+copies and adaptations of those materials to the extent of Licensor's rights.
+Separately licensed materials remain governed by their own terms. Historical
+licenses in docs/license-history/ and original donor notices are retained as
+records; see NOTICE.md for precedence and previously granted rights.
 
-1. Purpose
+"Evaluation" means investigation, learning, research, technical assessment,
+benchmarking, compatibility testing, experimentation, demonstration, and
+non-production proofs of concept to understand or validate the Covered
+Software, its limitations or suitability. It includes isolated or logically
+segregated sandbox integration and testing against authorized test data, mock
+services, simulations or non-operational copies of systems. Evaluation must
+not be relied on to perform actual operational work, authorize real changes,
+control live systems, or deliver an operational product or service. It may be
+funded, conducted during paid employment or in anticipation of procurement or
+commercial deployment; those circumstances alone do not disqualify Evaluation.
 
-IX-BlackFox is made source-available so that interested parties may inspect the
-project, review its technical structure, and perform limited noncommercial
-evaluation to decide whether to contact the copyright holder about a separate
-commercial or operational license.
+"Operational Use" means using the Covered Software or adaptations to perform,
+support, automate, authorize, verify, govern or otherwise materially serve
+actual production, business, customer, agency, mission or engineering
+operations, rather than testing in Evaluation. This includes internal live
+workflows, production CI/CD gates, operational decision support, real-world
+control and services on which users or organizations rely. Operational Use may
+occur without revenue or in a staging environment if it is relied upon for
+actual operational decisions or delivery.
 
-This license does not grant open-source rights. It does not grant permission for
-commercial use, production use, redistribution, modification, derivative works,
-hosted-service use, resale, procurement use, contractor use, agency operational
-use, government operational use, or any use intended to generate revenue,
-operational advantage, procurement advantage, or deployed capability unless a
-separate written agreement is executed with Bryce Lovell.
+2. No-fee evaluation grant
 
-2. Definitions
+Subject to this license, Licensor grants You a worldwide, nonexclusive,
+royalty-free copyright license, without a registration requirement, prior
+written agreement or fixed evaluation period, to:
 
-"Software" means the IX-BlackFox source code, documentation, tests, examples,
-configuration files, workflows, project artifacts, and other materials included
-in this repository or any release that references this license.
+(a) view, download, clone, reproduce, install, execute, inspect and study the
+    Covered Software for Evaluation;
+(b) privately modify, adapt, build, compile, debug and integrate the Covered
+    Software with Your non-production evaluation tools and test environments, including
+    private cloud or network-accessible sandboxes restricted to authorized
+    evaluation participants;
+(c) conduct internal and collaborative evaluation, including funded research,
+    benchmarking, comparative analysis and demonstrations; and
+(d) share copies, including private evaluation adaptations, within Your
+    organization and with its authorized personnel and contractors solely for
+    Your Evaluation. External collaborators may obtain their own copy under
+    this license; exchange of evaluation adaptations among collaborators is
+    permitted only privately for a joint Evaluation if each recipient agrees
+    to these terms and preserves all required notices. No sublicensing is
+    granted; recipients exercise rights directly under this license.
 
-"You" means the individual or legal entity accessing, viewing, evaluating, or
-using the Software.
+These rights apply equally to individuals, businesses, universities, research
+institutions, government laboratories, agencies, defense contractors and other
+organizations, subject to applicable law. Salaries, research funding, internal
+budgeting and compensation to contractors assisting an evaluator do not alone
+require a commercial license. The contractor exception does not authorize
+providing a generally offered hosted, managed, consulting or other commercial
+service built around the Covered Software or its adaptations.
 
-"Evaluation" means limited internal review or testing of the unmodified Software
-for the sole purpose of understanding its design, behavior, technical fit, or
-potential value before contacting the copyright holder about a separate license.
-Evaluation does not include production use, commercial use, operational use,
-redistribution, modification, integration into another product or service,
-resale, hosted-service use, or use for the benefit of a customer, client,
-program, contract, agency, employer, or third party.
+You may publish or share Your independently authored benchmark results,
+findings, reports, scholarly papers and non-confidential evaluation feedback,
+including negative findings. This includes ordinarily funded or compensated
+scholarly publishing. It does not grant a right to distribute the Covered
+Software or adaptations beyond the express permissions in this license, or to
+misrepresent provenance, certification or affiliation. No obligation to assign
+Your own original evaluation modifications or findings to Licensor is imposed.
 
-"Commercial Use" means any use, access, testing, evaluation, integration,
-deployment, distribution, demonstration, or other activity involving the Software
-that is connected to revenue, compensation, paid work, consulting, contracting,
-procurement, product development, service delivery, resale, investment,
-business operations, competitive advantage, or work performed for or on behalf
-of any company, agency, contractor, integrator, institution, or other
-organization.
+3. Uses requiring a separate written agreement
 
-"Operational Use" means use of the Software, in whole or in part, to support,
-automate, influence, validate, evaluate, document, approve, monitor, test,
-control, govern, or operate any real system, workflow, product, service,
-program, engineering process, procurement process, mission, customer engagement,
-or decision pipeline.
+Except as permitted by Section 2 or Section 4, You may not exercise rights in
+the Covered Software or adaptations without a separate written license from
+Licensor. In particular, a negotiated license is required before:
 
-"Modification" means any change, edit, adaptation, translation, transformation,
-conversion, extension, refactor, port, merge, extraction, or other alteration of
-the Software, including creation of derivative works.
+(a) Operational Use, including internal production, live CI/CD, customer
+    delivery, government operational programs and actual mission use, whether
+    or not revenue is generated;
+(b) operating or offering a hosted, managed or commercial service using the
+    Covered Software, including paid delivery of governance, verification or
+    engineering functionality to third parties;
+(c) selling, renting, sublicensing, commercially distributing, embedding in
+    products distributed to others, or OEM/white-label use of the Covered
+    Software or adaptations; or
+(d) public redistribution, rehosting or mirroring beyond Section 4 and the
+    expressly permitted evaluation collaboration in Section 2.
 
-3. Permitted Evaluation Rights
+An isolated, non-operational proof of concept, including one funded by an
+employer or intended to inform procurement, does not require such an agreement
+solely because it is funded or commercial in motivation. Payment to Licensor
+for optional support or a separately scoped engagement is not mandatory for
+Evaluation. If an engagement crosses into Operational Use, an agreement must
+be executed before that use begins. No fee schedule, support obligation,
+production authorization or acquisition commitment is implied by this license.
 
-Subject to full compliance with this license, You may:
+4. Hosting, notices and retained rights
 
-(a) view and inspect the Software;
+Where Licensor authorizes public hosting on GitHub, this license permits the
+platform and its users to exercise the public-repository rights granted under
+GitHub's applicable terms, including viewing and forking through that service.
+This does not authorize unrelated public redistribution, commercial operation
+or sublicensing outside those terms and the express grants in this license.
 
-(b) clone or download the Software solely for personal, noncommercial,
-non-operational evaluation;
+Preserve applicable copyright, attribution and license notices in copies and
+adaptations. Identify Your modified copies as modified; do not imply that
+Licensor authored, approved or certified them. Licensor retains ownership of
+Licensor's original materials; You retain rights in Your original additions,
+subject to the license for any incorporated Covered Software. No trademark,
+logo, trade name, or endorsement rights are granted. No express patent license
+is granted by this license; nothing here narrows patent rights previously or
+separately granted. Rights permitted by mandatory law remain unaffected.
 
-(c) run the unmodified Software locally solely for personal, noncommercial,
-non-operational evaluation; and
+Prior Apache-2.0 and MIT grants remain effective for the material to which they
+apply. This license does not cancel, narrow or condition those grants, impose
+new restrictions on separately licensed material, or claim exclusive rights
+over independently developed ideas, methods or software. See NOTICE.md and
+LICENSE-COMPONENTS.md. All other rights are reserved.
 
-(d) share a link to the original public repository.
+5. Commercial engagement
 
-These permissions are limited, revocable upon breach, non-exclusive,
-non-transferable, and do not include any rights not expressly granted in this
-license.
-
-4. Prohibited Uses
-
-Without prior written permission from Bryce Lovell under a separate agreement,
-You may not:
-
-(a) use the Software for any Commercial Use;
-
-(b) use the Software for any Operational Use;
-
-(c) use the Software in production or production-like environments;
-
-(d) modify the Software;
-
-(e) create derivative works based on the Software;
-
-(f) redistribute, sublicense, sell, rent, lease, lend, publish, mirror, rehost,
-package, or otherwise provide copies of the Software to any third party;
-
-(g) integrate the Software into any product, service, internal tool, hosted
-service, platform, workflow, pipeline, agent system, runtime, evaluation system,
-or engineering process;
-
-(h) use the Software to provide consulting, contracting, implementation,
-integration, testing, evaluation, assurance, compliance, governance, audit,
-DevSecOps, developer-tooling, autonomy, defense, safety, or engineering services;
-
-(i) use the Software for or on behalf of a company, agency, government entity,
-defense contractor, prime contractor, subcontractor, systems integrator,
-research institution, funded program, procurement effort, customer, client, or
-other organization;
-
-(j) use the Software to train, fine-tune, benchmark, evaluate, compare, improve,
-or operate any model, agent, automated repair system, development tool,
-commercial product, procurement artifact, proposal, whitepaper, internal roadmap,
-or competing implementation;
-
-(k) remove, obscure, or alter copyright, license, attribution, or restriction
-notices;
-
-(l) claim ownership of the Software or imply endorsement, sponsorship,
-affiliation, approval, certification, procurement status, production readiness,
-or official relationship with Bryce Lovell or IX-BlackFox;
-
-(m) use the Software in any way that violates applicable law, regulation,
-contractual obligation, export-control obligation, confidentiality obligation,
-or third-party right; or
-
-(n) attempt to circumvent the intent of this license by using contractors,
-affiliates, subsidiaries, customers, vendors, integrators, automated systems, or
-other third parties to perform restricted activity.
-
-5. Commercial and Operational Licensing
-
-Commercial, production, hosted-service, resale, redistribution, modification,
-derivative deployment, government operational, agency operational, defense
-contractor, systems integrator, procurement, pilot, funded evaluation, or
-organization-backed use requires prior written permission and a separate license
-agreement with Bryce Lovell.
-
-Contact path:
+Contact Bryce Lovell to discuss operational, integration, support, OEM,
+redistribution, partnership, intellectual property acquisition or other
+commercial terms. Negotiated agreements may define permitted scope, deployment,
+fees, support, liability and duration. A written agreement is required before
+restricted use; a discussion, download, issue or evaluation is not permission
+for that use.
 
 LinkedIn: https://www.linkedin.com/in/brycewdesign/
 GitHub: https://github.com/BryceWDesign/IX-BlackFox
 
-No commercial or operational rights are granted until a separate written
-agreement is executed.
+6. Contributions and feedback
 
-6. No Implied Rights
+No copyright assignment or automatic broad relicensing of private evaluation
+modifications is required. Public contributions are subject to the applicable
+hosting terms and repository license; incorporation of code intended for
+commercial distribution may require a separate written contribution agreement
+confirming sufficient rights. Do not submit confidential, classified,
+export-controlled, employer-owned or third-party material without authorization.
+Licensor has no obligation to accept contributions or provide support.
 
-All rights not expressly granted are reserved by Bryce Lovell. No license is
-granted by implication, estoppel, waiver, course of dealing, or otherwise.
+7. Compliance, disclaimer and liability
 
-This license does not grant rights to any trade name, trademark, service mark,
-logo, project name, brand, domain name, social-media handle, or other identifier
-associated with Bryce Lovell or IX-BlackFox.
+You are responsible for applicable laws, export controls, sanctions,
+confidentiality, privacy, safety and third-party rights. This license is a
+copyright permission, not a regulatory authorization or a security, safety,
+procurement or operational certification. IX-BlackFox is a research prototype.
 
-7. Contributions
+THE COVERED SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, SECURITY, RELIABILITY OR
+AVAILABILITY. TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR IS NOT LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+ARISING FROM THE COVERED SOFTWARE OR ITS USE, INCLUDING LOST PROFITS, LOST DATA,
+BUSINESS INTERRUPTION OR OPERATIONAL FAILURE. Nothing excludes liability that
+cannot lawfully be excluded.
 
-This project is not accepting license-implied contributions under this license.
-Unless a separate written contribution agreement states otherwise, any submission
-of code, documentation, suggestions, issues, pull requests, feedback, examples,
-ideas, or other materials does not create any obligation for Bryce Lovell to use,
-review, accept, compensate, credit, or license that submission.
+8. Termination and severability
 
-Do not submit confidential, proprietary, export-controlled, classified,
-restricted, employer-owned, customer-owned, or third-party-owned information.
+Rights granted under this license terminate on material breach. For a first
+breach that is capable of cure, rights are reinstated if You cure it within
+30 days of becoming aware of the breach or receiving notice, whichever occurs
+first. While rights are terminated, cease all use under this license and
+remove copies except those
+required by law or held under separately applicable rights. Termination does
+not extinguish accrued remedies, independently granted rights or the disclaimer
+and limitation of liability. If a provision is unenforceable, the remainder
+continues to apply to the extent permitted by law. No unilateral change to a
+future release retroactively alters this license for copies already lawfully
+received under it.
 
-8. Prior Apache-2.0 Versions
+9. License classification
 
-Some earlier versions of IX-BlackFox were released under the Apache License,
-Version 2.0. This license does not retroactively revoke rights that were already
-granted for those earlier Apache-2.0 versions.
-
-Beginning with the license-transition commit or release that includes this
-license, new versions of IX-BlackFox are governed by this IX-BlackFox
-Source-Available Evaluation License v1.0 unless a later written license states
-otherwise.
-
-9. No Warranty
-
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OR
-CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION ANY
-WARRANTIES OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, FITNESS FOR A PARTICULAR
-PURPOSE, SECURITY, RELIABILITY, ACCURACY, COMPLETENESS, PERFORMANCE,
-AVAILABILITY, OR ERROR-FREE OPERATION.
-
-The Software is a research prototype. It is not certified, production-ready,
-procurement-ready, safety-certified, security-certified, compliance-certified,
-or approved for operational use.
-
-10. Limitation of Liability
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, BRYCE LOVELL SHALL NOT BE LIABLE FOR ANY
-DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, PUNITIVE, OR
-OTHER DAMAGES, INCLUDING WITHOUT LIMITATION LOST PROFITS, LOST REVENUE, LOST
-DATA, BUSINESS INTERRUPTION, PROCUREMENT LOSS, CONTRACT LOSS, GOODWILL LOSS,
-SECURITY INCIDENTS, SYSTEM FAILURES, OPERATIONAL FAILURES, OR THIRD-PARTY CLAIMS,
-ARISING FROM OR RELATED TO THE SOFTWARE OR THIS LICENSE, EVEN IF ADVISED OF THE
-POSSIBILITY OF SUCH DAMAGES.
-
-11. Termination
-
-Any violation of this license automatically terminates all permissions granted to
-You under this license. Upon termination, You must immediately stop accessing,
-using, evaluating, running, or retaining the Software and must delete all copies
-in Your possession or control, except where retention is required by law.
-
-Termination does not limit any remedies available to Bryce Lovell.
-
-12. Governing Law and Severability
-
-This license should be interpreted to preserve the maximum restriction and
-reservation of rights permitted by applicable law. If any provision is held
-unenforceable, the remaining provisions remain in effect.
-
-13. Plain-Language Summary
-
-You may view and locally evaluate the unmodified Software for personal,
-noncommercial, non-operational review.
-
-You may not use it commercially, modify it, redistribute it, deploy it, integrate
-it, profit from it, provide services with it, use it for an organization, or use
-it for government, agency, contractor, procurement, funded, production, or
-operational purposes unless You first obtain written permission and a separate
-license from Bryce Lovell.
-
-The plain-language summary is provided for convenience only. The license terms
-above control.
+This is a source-available commercial license, not an OSI-approved open-source
+license. No mandatory conversion to an open-source license is promised. The
+permissions above, not any summary or marketing material, control.

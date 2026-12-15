@@ -1,4 +1,11 @@
-# Apply and verify 0.7.0 on Windows
+# Windows setup — Wave 20 v0.8.0
+
+For the current candidate, follow [Wave 20 publication review](docs/wave20-publication-review.md)
+for exact integrity checks, owner rights review, review-branch delivery and
+remote CI verification. Do not use the historical direct-to-main commands
+below for Wave 20. No contract is needed for permitted local evaluation.
+
+## Historical Wave 19 (0.7.0) instructions
 
 The source archive contains the full project and no Git metadata. Preserve your existing checkout's `.git` directory and history. Keep a clean backup or commit of your current work before applying a release.
 

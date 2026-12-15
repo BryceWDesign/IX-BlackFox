@@ -416,6 +416,14 @@ class GatewayConfig:
             self.source_path,
         }:
             raise ValueError("Autonomy requires a separate operation database.")
+        gate = config.cognitive_gate
+        if gate is not None:
+            if config.verification is None:
+                raise ValueError("Cognitive gate requires Wave 19 verification.")
+            gate.keys()
+            if gate.database in {config.database, mesh.database, self.receipt_database,
+                                 self.identity_revocation_database, self.source_path}:
+                raise ValueError("Cognitive gate requires a separate registry database.")
         observer = next(
             (
                 issuer for issuer in self.trusted_issuers

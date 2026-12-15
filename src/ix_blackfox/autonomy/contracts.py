@@ -11,6 +11,7 @@ from typing import TYPE_CHECKING, Any
 from ix_blackfox.authority_crypto.encoding import canonical_bytes, digest
 
 if TYPE_CHECKING:
+    from ix_blackfox.engineering.gate import CognitiveGateConfig
     from ix_blackfox.verification.contracts import VerificationConfig
 
 
@@ -77,12 +78,16 @@ class AutonomyConfig:
     observer_key_id: str
     max_evidence_age_seconds: int
     verification: VerificationConfig | None = None
+    cognitive_gate: CognitiveGateConfig | None = None
 
     @classmethod
     def parse(cls, payload: Any, base: Path) -> AutonomyConfig:
+        from ix_blackfox.engineering.gate import CognitiveGateConfig
         from ix_blackfox.verification.contracts import VerificationConfig
 
-        optional = {"verification"} if isinstance(payload, dict) and "verification" in payload else set()
+        optional = {key for key in ("verification", "cognitive_gate") if isinstance(payload, dict) and key in payload}
+        if "cognitive_gate" in optional and "verification" not in optional:
+            raise OperationError("Cognitive gate requires Wave 19 verification.")
         data = object_fields(
             payload,
             {
@@ -108,7 +113,8 @@ class AutonomyConfig:
             integer(
                 data["max_evidence_age_seconds"], "max_evidence_age_seconds", 1, 86400
             ),
-            VerificationConfig.parse(data["verification"], base) if optional else None,
+            VerificationConfig.parse(data["verification"], base) if "verification" in optional else None,
+            CognitiveGateConfig.parse(data["cognitive_gate"], base) if "cognitive_gate" in optional else None,
         )
 
     @property
@@ -120,6 +126,7 @@ class AutonomyConfig:
                 "observer_issuer": self.observer_issuer,
                 "observer_key_id": self.observer_key_id,
                 "max_evidence_age_seconds": self.max_evidence_age_seconds,
+                **({"cognitive_gate": self.cognitive_gate.policy_digest} if self.cognitive_gate else {}),
             }
         )
 

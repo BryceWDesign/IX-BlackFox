@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ix-zero"
+version = "10.0.0"
+description = "Experimental cognitive capability formation and evidence-led neural-symbolic inquiry"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+browser = ["playwright>=1.40,<2"]
+neural = ["numpy>=2.0,<3", "torch>=2.6,<3"]
+
+[project.scripts]
+ix-zero = "ix_zero.cli:main"
+ix-zero-hybrid = "ix_zero.hybrid_cli:main"
+ix-zero-continual = "ix_zero.continual_cli:main"
+ix-zero-general = "ix_zero.general_cli:main"
+ix-zero-research = "ix_zero.research_cli:main"
+ix-zero-browser = "ix_zero.browser_learning:main"
+ix-zero-adaptive = "ix_zero.adaptive_cli:main"
+ix-zero-grounding = "ix_zero.grounding_cli:main"
+ix-zero-continuous = "ix_zero.continuous_cli:main"
+ix-zero-development = "ix_zero.development_cli:main"
+ix-zero-v9 = "ix_zero.development_v9:main"
+
+[tool.setuptools]
+packages = ["ix_zero", "ix_zero._ix_vendor", "ix_zero._sally_vendor", "ix_zero._sally_vendor.cognition"]
+
+[tool.setuptools.package-data]
+ix_zero = ["policies/*.ix"]
+"ix_zero._ix_vendor" = ["LICENSE"]
+"ix_zero._sally_vendor" = ["LICENSE"]

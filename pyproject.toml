@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ix-blackfox"
-version = "0.7.0"
-description = "Evidence-conditioned authority gateway and governed AI engineering control plane."
+version = "0.8.0"
+description = "Governed engineering intelligence research fabric and evidence-conditioned authority gateway."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
@@ -39,6 +39,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+neural = ["numpy>=2.0,<3", "torch>=2.6,<3"]
 aws-kms = ["boto3>=1.35,<2"]
 hsm = ["python-pkcs11>=0.7,<0.11"]
 dev = [
@@ -54,9 +55,15 @@ blackfox = "ix_blackfox.interface.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
+license-files = ["LICENSE", "LICENSE-COMPONENTS.md", "LICENSE-APACHE-2.0.txt", "NOTICE.md"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+ix_zero = ["policies/*.ix", "LICENSE-ZERO", "NOTICE-ZERO.md", "LICENSE-COMPONENTS-ZERO.md", "BLACKFOX-LICENSING.md"]
+"ix_zero._ix_vendor" = ["LICENSE"]
+"ix_zero._sally_vendor" = ["LICENSE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -71,6 +78,8 @@ addopts = [
 line-length = 88
 target-version = "py311"
 src = ["src", "tests"]
+extend-exclude = ["src/ix_zero", "research/ix-zero-v10"]
+force-exclude = true
 
 [tool.ruff.lint]
 select = [
@@ -88,6 +97,7 @@ ignore = ["E501"]
 
 [tool.mypy]
 files = ["src"]
+exclude = ["src/ix_zero/"]
 python_version = "3.11"
 mypy_path = "src"
 strict = true
@@ -96,3 +106,7 @@ warn_redundant_casts = true
 warn_unused_ignores = true
 show_error_codes = true
 pretty = true
+
+[[tool.mypy.overrides]]
+module = ["ix_zero", "ix_zero.*"]
+follow_imports = "skip"

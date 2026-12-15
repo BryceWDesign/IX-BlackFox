@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/work20/IX-BlackFox-main
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ix-blackfox
+  Building wheel for ix-blackfox (pyproject.toml): started
+  Building wheel for ix-blackfox (pyproject.toml): finished with status 'done'
+  Created wheel for ix-blackfox: filename=ix_blackfox-0.8.0-py3-none-any.whl size=1487971 sha256=a528e55d22e759610f76b60af56207d79d530d1fad51cfcc0fdce38ba18852a2
+  Stored in directory: /tmp/pip-ephem-wheel-cache-5w9b6wri/wheels/c0/06/76/d4ba72eff7c237895c389d92309e37a65fa727bdc9867be7a8
+Successfully built ix-blackfox

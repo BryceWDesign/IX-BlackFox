@@ -1,0 +1,6 @@
+{
+  "hybrid_assessment_checks": 2320,
+  "shifted_assessments_rejected": 2,
+  "trials": 2,
+  "zero_assessment_checks": 1296
+}

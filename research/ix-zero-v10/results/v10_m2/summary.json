@@ -1,0 +1,2422 @@
+{
+  "protocol": {
+    "arms": [
+      "adaptive",
+      "fixed",
+      "random_schedule",
+      "one_probe",
+      "memory_only"
+    ],
+    "calibrations": [
+      "complete",
+      "sparse"
+    ],
+    "depth": 2,
+    "families": [
+      "gated",
+      "unlock",
+      "parity",
+      "direct",
+      "blind",
+      "gated_bias"
+    ],
+    "limitation": "developer-authored finite deterministic worlds; sparse calibration with two unseen source states; no independent family evaluation",
+    "name": "v10-m2-binary-interventions-v1",
+    "profiles": [
+      "native",
+      "permuted",
+      "shifted",
+      "blind",
+      "denied"
+    ],
+    "source": "exhaustive matched-start trajectories; separate reference at end",
+    "target": "actual authorized sequential execution; evaluator labels withheld",
+    "trials": 8
+  },
+  "summary": {
+    "complete": {
+      "blind": {
+        "blind": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      },
+      "direct": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "random_schedule": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 80,
+            "withheld": 8,
+            "wrong": 28
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 56,
+            "probes": 80,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 80,
+            "withheld": 8,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "random_schedule": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 80,
+            "withheld": 8,
+            "wrong": 28
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 80,
+            "withheld": 8,
+            "wrong": 56
+          }
+        }
+      },
+      "gated": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 10,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 10
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 40,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 20,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 48,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "fixed": {
+            "correct": 24,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 8
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 15,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 5
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 10,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 10
+          }
+        }
+      },
+      "gated_bias": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 10,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 10
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 40,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 20
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 48
+          },
+          "fixed": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 24
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 5,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 15
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 96,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 10,
+            "denied": 0,
+            "probes": 72,
+            "withheld": 44,
+            "wrong": 10
+          }
+        }
+      },
+      "parity": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 8
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 80,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 80,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 16,
+            "probes": 24,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 16
+          }
+        }
+      },
+      "unlock": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 8,
+            "probes": 8,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 128,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        }
+      }
+    },
+    "sparse": {
+      "blind": {
+        "blind": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      },
+      "direct": {
+        "blind": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "random_schedule": {
+            "correct": 24,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 16,
+            "wrong": 24
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 64,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 48,
+            "probes": 64,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 64,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 48,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 16,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "random_schedule": {
+            "correct": 24,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 16,
+            "wrong": 24
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 0,
+            "wrong": 64
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 16,
+            "wrong": 48
+          }
+        }
+      },
+      "gated": {
+        "blind": {
+          "adaptive": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 32,
+            "probes": 32,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 32,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 24,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 8
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      },
+      "gated_bias": {
+        "blind": {
+          "adaptive": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 32,
+            "probes": 32,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 32
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 24
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 64,
+            "withheld": 32,
+            "wrong": 16
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      },
+      "parity": {
+        "blind": {
+          "adaptive": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "fixed": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 8
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 56,
+            "probes": 72,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 56,
+            "probes": 72,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 16,
+            "probes": 24,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 16,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 0
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 56
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 56
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 32,
+            "withheld": 48,
+            "wrong": 16
+          }
+        }
+      },
+      "unlock": {
+        "blind": {
+          "adaptive": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "fixed": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        },
+        "denied": {
+          "adaptive": {
+            "correct": 0,
+            "denied": 56,
+            "probes": 56,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 0,
+            "denied": 56,
+            "probes": 56,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 0,
+            "denied": 8,
+            "probes": 8,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "adaptive": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "fixed": {
+            "correct": 56,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 8,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 0
+          }
+        },
+        "permuted": {
+          "adaptive": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "fixed": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        },
+        "shifted": {
+          "adaptive": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "fixed": {
+            "correct": 28,
+            "denied": 0,
+            "probes": 112,
+            "withheld": 8,
+            "wrong": 28
+          },
+          "memory_only": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "one_probe": {
+            "correct": 0,
+            "denied": 0,
+            "probes": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "random_schedule": {
+            "correct": 4,
+            "denied": 0,
+            "probes": 16,
+            "withheld": 56,
+            "wrong": 4
+          }
+        }
+      }
+    }
+  },
+  "work": {
+    "complete": {
+      "adaptive": {
+        "admitted_tools": 40,
+        "alternatives": 960,
+        "label_reads": 4800,
+        "prefix_reads": 4416,
+        "search_nodes": 1968,
+        "source_action_receipts": 6912,
+        "source_reference_receipts": 3456,
+        "target_action_receipts": 2640,
+        "target_episodes": 1920,
+        "validation_action_receipts": 576,
+        "validation_reference_receipts": 384
+      },
+      "fixed": {
+        "admitted_tools": 40,
+        "alternatives": 1248,
+        "label_reads": 10176,
+        "prefix_reads": 6720,
+        "search_nodes": 2928,
+        "source_action_receipts": 6912,
+        "source_reference_receipts": 3456,
+        "target_action_receipts": 2384,
+        "target_episodes": 1920,
+        "validation_action_receipts": 512,
+        "validation_reference_receipts": 384
+      },
+      "memory_only": {
+        "admitted_tools": 0,
+        "alternatives": 0,
+        "label_reads": 384,
+        "prefix_reads": 0,
+        "search_nodes": 48,
+        "source_action_receipts": 6912,
+        "source_reference_receipts": 3456,
+        "target_action_receipts": 0,
+        "target_episodes": 1920,
+        "validation_action_receipts": 0,
+        "validation_reference_receipts": 384
+      },
+      "one_probe": {
+        "admitted_tools": 8,
+        "alternatives": 144,
+        "label_reads": 1536,
+        "prefix_reads": 1152,
+        "search_nodes": 336,
+        "source_action_receipts": 6912,
+        "source_reference_receipts": 3456,
+        "target_action_receipts": 320,
+        "target_episodes": 1920,
+        "validation_action_receipts": 64,
+        "validation_reference_receipts": 384
+      },
+      "random_schedule": {
+        "admitted_tools": 20,
+        "alternatives": 136,
+        "label_reads": 1120,
+        "prefix_reads": 736,
+        "search_nodes": 320,
+        "source_action_receipts": 6912,
+        "source_reference_receipts": 3456,
+        "target_action_receipts": 1328,
+        "target_episodes": 1920,
+        "validation_action_receipts": 272,
+        "validation_reference_receipts": 384
+      }
+    },
+    "sparse": {
+      "adaptive": {
+        "admitted_tools": 30,
+        "alternatives": 828,
+        "label_reads": 3294,
+        "prefix_reads": 3006,
+        "search_nodes": 1704,
+        "source_action_receipts": 5184,
+        "source_reference_receipts": 2592,
+        "target_action_receipts": 1920,
+        "target_episodes": 1920,
+        "validation_action_receipts": 150,
+        "validation_reference_receipts": 96
+      },
+      "fixed": {
+        "admitted_tools": 22,
+        "alternatives": 1116,
+        "label_reads": 7326,
+        "prefix_reads": 4734,
+        "search_nodes": 2664,
+        "source_action_receipts": 5184,
+        "source_reference_receipts": 2592,
+        "target_action_receipts": 1344,
+        "target_episodes": 1920,
+        "validation_action_receipts": 138,
+        "validation_reference_receipts": 96
+      },
+      "memory_only": {
+        "admitted_tools": 0,
+        "alternatives": 0,
+        "label_reads": 288,
+        "prefix_reads": 0,
+        "search_nodes": 48,
+        "source_action_receipts": 5184,
+        "source_reference_receipts": 2592,
+        "target_action_receipts": 0,
+        "target_episodes": 1920,
+        "validation_action_receipts": 0,
+        "validation_reference_receipts": 96
+      },
+      "one_probe": {
+        "admitted_tools": 8,
+        "alternatives": 144,
+        "label_reads": 1152,
+        "prefix_reads": 864,
+        "search_nodes": 336,
+        "source_action_receipts": 5184,
+        "source_reference_receipts": 2592,
+        "target_action_receipts": 320,
+        "target_episodes": 1920,
+        "validation_action_receipts": 68,
+        "validation_reference_receipts": 96
+      },
+      "random_schedule": {
+        "admitted_tools": 9,
+        "alternatives": 118,
+        "label_reads": 800,
+        "prefix_reads": 512,
+        "search_nodes": 284,
+        "source_action_receipts": 5184,
+        "source_reference_receipts": 2592,
+        "target_action_receipts": 544,
+        "target_episodes": 1920,
+        "validation_action_receipts": 110,
+        "validation_reference_receipts": 96
+      }
+    }
+  }
+}

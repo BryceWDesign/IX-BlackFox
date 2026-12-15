@@ -1,0 +1,1312 @@
+{
+  "balloons": [
+    {
+      "arm": "cumulative",
+      "seed": 76001,
+      "summary": {
+        "calls": 48,
+        "correct": 16,
+        "raw": 64,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    {
+      "arm": "warm_raw",
+      "seed": 76001,
+      "summary": {
+        "calls": 0,
+        "correct": 0,
+        "raw": 0,
+        "withheld": 16,
+        "wrong": 0
+      }
+    },
+    {
+      "arm": "cold_raw",
+      "seed": 76001,
+      "summary": {
+        "calls": 0,
+        "correct": 0,
+        "raw": 0,
+        "withheld": 16,
+        "wrong": 0
+      }
+    }
+  ],
+  "cases": [
+    {
+      "arm": "cumulative",
+      "profile": "swapped",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 32,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 32
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_sparse",
+      "profile": "swapped",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_full",
+      "profile": "swapped",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 310,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 32,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 32
+          }
+        }
+      }
+    },
+    {
+      "arm": "cumulative",
+      "profile": "nonlocal",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 24,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 576,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 30,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 34
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_sparse",
+      "profile": "nonlocal",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 24,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 576,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_full",
+      "profile": "nonlocal",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 24,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 576,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 310,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 30,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 34
+          }
+        }
+      }
+    },
+    {
+      "arm": "cumulative",
+      "profile": "biased_all",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 0,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 8
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 0,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 64
+          }
+        },
+        "guarded": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 32,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 32
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_sparse",
+      "profile": "biased_all",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 0,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 8
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 0,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 64
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_full",
+      "profile": "biased_all",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 8,
+            "correct": 0,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 8
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 0,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 64
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 310,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 8,
+            "correct": 4,
+            "raw": 16,
+            "withheld": 0,
+            "wrong": 4
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 32,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 32,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 32
+          }
+        }
+      }
+    },
+    {
+      "arm": "cumulative",
+      "profile": "dynamic",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "guarded": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 192,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 320,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_sparse",
+      "profile": "dynamic",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    {
+      "arm": "raw_full",
+      "profile": "dynamic",
+      "seed": 75001,
+      "summary": {
+        "final": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        },
+        "guarded": {},
+        "native": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "direct": {
+            "calls": 8,
+            "correct": 8,
+            "raw": 8,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 310,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 64,
+            "correct": 64,
+            "raw": 384,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "shift": {
+          "anchor": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "pair": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          },
+          "triple": {
+            "calls": 0,
+            "correct": 0,
+            "raw": 0,
+            "withheld": 64,
+            "wrong": 0
+          }
+        }
+      }
+    }
+  ],
+  "protocol": "m5-lifecycle-v1",
+  "public_arc_64": {
+    "fixed": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 64,
+        "wrong": 0
+      },
+      "tasks": 64,
+      "work": {
+        "calls": 511,
+        "candidates": 512,
+        "examples": 2224,
+        "input_cells": 400246,
+        "instructions": 1946,
+        "mapping_cells": 0,
+        "ranking_rows": 0,
+        "relational_candidates": 59987
+      }
+    },
+    "geometry": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 64,
+        "wrong": 0
+      },
+      "tasks": 64,
+      "work": {
+        "calls": 508,
+        "candidates": 512,
+        "examples": 2224,
+        "input_cells": 400246,
+        "instructions": 1946,
+        "mapping_cells": 0,
+        "ranking_rows": 1152,
+        "relational_candidates": 49111
+      }
+    },
+    "learned": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 64,
+        "wrong": 0
+      },
+      "tasks": 64,
+      "work": {
+        "calls": 491,
+        "candidates": 512,
+        "examples": 2224,
+        "input_cells": 427479,
+        "instructions": 2019,
+        "mapping_cells": 0,
+        "ranking_rows": 1216,
+        "relational_candidates": 54888
+      }
+    },
+    "learned_without_library": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 64,
+        "wrong": 0
+      },
+      "tasks": 64,
+      "work": {
+        "calls": 482,
+        "candidates": 512,
+        "examples": 2224,
+        "input_cells": 400246,
+        "instructions": 1946,
+        "mapping_cells": 0,
+        "ranking_rows": 1152,
+        "relational_candidates": 53535
+      }
+    },
+    "native": {
+      "score": {
+        "correct": 3,
+        "exact_task": 3,
+        "withheld": 64,
+        "wrong": 0
+      },
+      "tasks": 64,
+      "work": {
+        "calls": 64,
+        "relational_candidates": 7877
+      }
+    }
+  },
+  "status": "superseded pilot; code subsequently added retained-context replay, compact logs and stronger expression control; no final claims from pilot"
+}

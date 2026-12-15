@@ -1,0 +1,12 @@
+{
+  "control_design_correct": 144,
+  "control_heldout_correct": 813,
+  "design_scenarios": 144,
+  "domains": 3,
+  "heldout_points": 813,
+  "larger_budget_promoted": 3,
+  "regime_changes_rejected": 3,
+  "smaller_budget_promoted": 1,
+  "verified_designs": 3,
+  "zero_heldout_correct": 813
+}

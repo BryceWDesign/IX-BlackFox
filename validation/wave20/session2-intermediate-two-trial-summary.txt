@@ -1,0 +1,382 @@
+[
+  {
+    "ablation": {
+      "intact": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "removed": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "restored": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "sham": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      }
+    },
+    "authorization": false,
+    "blocked_prediction": null,
+    "control_anchor_cost": {
+      "calibration_reference_labels": 8,
+      "calibration_score": {
+        "correct": 8,
+        "raw_reads": 16,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "cpu_ns": 328449,
+      "source_raw_reads": 24,
+      "source_reference_labels": 8,
+      "wall_ns": 329967
+    },
+    "control_target": {
+      "dual_interlock": {
+        "adaptive_prior": {
+          "correct": 64,
+          "raw_reads": 192,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 64,
+          "raw_reads": 192,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 64,
+          "wrong": 0
+        }
+      },
+      "majority": {
+        "adaptive_prior": {
+          "correct": 512,
+          "raw_reads": 2560,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 512,
+          "raw_reads": 2560,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 512,
+          "wrong": 0
+        }
+      },
+      "pair_disagreement": {
+        "adaptive_prior": {
+          "correct": 64,
+          "raw_reads": 256,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 64,
+          "raw_reads": 256,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 64,
+          "wrong": 0
+        }
+      },
+      "triple_disagreement": {
+        "adaptive_prior": {
+          "correct": 512,
+          "raw_reads": 3072,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 512,
+          "raw_reads": 3072,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 512,
+          "wrong": 0
+        }
+      }
+    },
+    "hybrid_additional_source_reads": 0,
+    "hybrid_assessment_accepted": true,
+    "hybrid_independent_checks": 1160,
+    "hybrid_recovery_target": {
+      "correct": 512,
+      "raw_reads": 2560,
+      "withheld": 0,
+      "wrong": 0
+    },
+    "independent_checks": 648,
+    "pending": [
+      "majority"
+    ],
+    "remaining_after_monitor": [],
+    "round_admissions": [
+      [
+        "dual_interlock",
+        "pair_disagreement"
+      ],
+      [
+        "triple_disagreement"
+      ],
+      []
+    ],
+    "serialized_bank_bytes": 2504,
+    "serialized_candidate_bytes": 10568462,
+    "shift_accepted": false,
+    "stop_reason": "plateau",
+    "zero_anchor_receipts": 216,
+    "zero_anchor_validation_receipts": 24,
+    "zero_cost_all_attempts": {
+      "calibration_raw_reads": 3584,
+      "calibration_reference_labels": 2688,
+      "row_checks": 7990,
+      "search_candidates": 1293,
+      "source_raw_reads": 15872,
+      "source_reference_labels": 2688,
+      "source_tool_calls": 29440
+    },
+    "zero_target": {
+      "dual_interlock": {
+        "correct": 64,
+        "raw_reads": 256,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "majority": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "pair_disagreement": {
+        "correct": 64,
+        "raw_reads": 256,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "triple_disagreement": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      }
+    }
+  },
+  {
+    "ablation": {
+      "intact": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "removed": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "restored": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "sham": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      }
+    },
+    "authorization": false,
+    "blocked_prediction": null,
+    "control_anchor_cost": {
+      "calibration_reference_labels": 8,
+      "calibration_score": {
+        "correct": 8,
+        "raw_reads": 16,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "cpu_ns": 566163,
+      "source_raw_reads": 24,
+      "source_reference_labels": 8,
+      "wall_ns": 568650
+    },
+    "control_target": {
+      "dual_interlock": {
+        "adaptive_prior": {
+          "correct": 64,
+          "raw_reads": 192,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 64,
+          "raw_reads": 192,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 64,
+          "wrong": 0
+        }
+      },
+      "majority": {
+        "adaptive_prior": {
+          "correct": 512,
+          "raw_reads": 2560,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 512,
+          "raw_reads": 2560,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 512,
+          "wrong": 0
+        }
+      },
+      "pair_disagreement": {
+        "adaptive_prior": {
+          "correct": 64,
+          "raw_reads": 256,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 64,
+          "raw_reads": 256,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 64,
+          "wrong": 0
+        }
+      },
+      "triple_disagreement": {
+        "adaptive_prior": {
+          "correct": 512,
+          "raw_reads": 3072,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "evidence_replay": {
+          "correct": 512,
+          "raw_reads": 3072,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "raw_reads": 0,
+          "withheld": 512,
+          "wrong": 0
+        }
+      }
+    },
+    "hybrid_additional_source_reads": 0,
+    "hybrid_assessment_accepted": true,
+    "hybrid_independent_checks": 1160,
+    "hybrid_recovery_target": {
+      "correct": 512,
+      "raw_reads": 2560,
+      "withheld": 0,
+      "wrong": 0
+    },
+    "independent_checks": 648,
+    "pending": [
+      "majority"
+    ],
+    "remaining_after_monitor": [],
+    "round_admissions": [
+      [
+        "dual_interlock",
+        "pair_disagreement"
+      ],
+      [
+        "triple_disagreement"
+      ],
+      []
+    ],
+    "serialized_bank_bytes": 2504,
+    "serialized_candidate_bytes": 10568461,
+    "shift_accepted": false,
+    "stop_reason": "plateau",
+    "zero_anchor_receipts": 216,
+    "zero_anchor_validation_receipts": 24,
+    "zero_cost_all_attempts": {
+      "calibration_raw_reads": 3584,
+      "calibration_reference_labels": 2688,
+      "row_checks": 7223,
+      "search_candidates": 1293,
+      "source_raw_reads": 15872,
+      "source_reference_labels": 2688,
+      "source_tool_calls": 29440
+    },
+    "zero_target": {
+      "dual_interlock": {
+        "correct": 64,
+        "raw_reads": 256,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "majority": {
+        "correct": 0,
+        "raw_reads": 0,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "pair_disagreement": {
+        "correct": 64,
+        "raw_reads": 256,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "triple_disagreement": {
+        "correct": 512,
+        "raw_reads": 3072,
+        "withheld": 0,
+        "wrong": 0
+      }
+    }
+  }
+]

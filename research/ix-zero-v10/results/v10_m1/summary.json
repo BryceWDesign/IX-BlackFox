@@ -1,0 +1,495 @@
+{
+  "authored_control": {
+    "composed": {
+      "score": {
+        "correct": 5,
+        "exact_task": 1,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "work": {
+        "candidates": 307,
+        "examples": 335,
+        "input_cells": 26565,
+        "instructions": 651,
+        "mapping_cells": 172,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "primitive": {
+      "score": {
+        "correct": 0,
+        "exact_task": 0,
+        "withheld": 5,
+        "wrong": 0
+      },
+      "work": {
+        "candidates": 18,
+        "examples": 18,
+        "input_cells": 714,
+        "instructions": 17,
+        "mapping_cells": 0,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "recalled": {
+      "score": {
+        "correct": 5,
+        "exact_task": 1,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "work": {
+        "candidates": 19,
+        "examples": 26,
+        "input_cells": 1146,
+        "instructions": 33,
+        "mapping_cells": 36,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "removed": {
+      "score": {
+        "correct": 0,
+        "exact_task": 0,
+        "withheld": 5,
+        "wrong": 0
+      },
+      "work": {
+        "candidates": 18,
+        "examples": 18,
+        "input_cells": 714,
+        "instructions": 17,
+        "mapping_cells": 0,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    }
+  },
+  "authored_source_work": {
+    "candidates": 307,
+    "examples": 319,
+    "input_cells": 25478,
+    "instructions": 619,
+    "mapping_cells": 176,
+    "ranking_rows": 0,
+    "relational_candidates": 0
+  },
+  "bridge_summary": {
+    "combined": {
+      "correct": 2,
+      "exact_task": 2,
+      "withheld": 21,
+      "wrong": 0
+    },
+    "extra_relational_attempts": 2304,
+    "tasks": 20,
+    "v9": {
+      "correct": 2,
+      "exact_task": 2,
+      "withheld": 21,
+      "wrong": 0
+    }
+  },
+  "evidence_summary": {
+    "ambiguous_evidence_only": {
+      "withheld": 96
+    },
+    "ambiguous_native": {
+      "correct": 24,
+      "withheld": 48,
+      "wrong": 24
+    },
+    "revealed_evidence_only": {
+      "correct": 16
+    },
+    "revealed_native": {
+      "correct": 4,
+      "withheld": 12
+    }
+  },
+  "fresh_replay": {
+    "byte_identical": true,
+    "campaign_sha256": "956071865063ed04d777f55b8b0ad17c06b5200a10fbd714ffaf0dd7a5d4f916"
+  },
+  "hosted_ci": "not run",
+  "library": {
+    "m:c98a6c3eb31c54aea7ef8b38": {
+      "evidence_digest": "3d2b1e76a8a1f9da2034e774c16b900e094b0953b5abd4be1d1d86044f2e7345",
+      "expanded": [
+        "hflip",
+        "vflip"
+      ],
+      "name": "m:c98a6c3eb31c54aea7ef8b38",
+      "source": "6150a2bd",
+      "validation_index": 1
+    }
+  },
+  "milestone": 1,
+  "neural": {
+    "custom_training_rows": 79760,
+    "external_inference": false,
+    "feature_sha256": "3f532467c6fe0d4c89805d1ed5d412865cd1cce795baa0cc4589763af5d1e19f",
+    "hidden": 16,
+    "initial_seed": 20261214,
+    "label_sha256": "0ed10b9c60d3c30de43981791d4a46212f2cd23f6e06798df72ebf2884510c5f",
+    "matrix_parameter_count": 1089,
+    "max_logit_delta": 1.7763568394002505e-15,
+    "max_parameter_delta": 1.1102230246251565e-16,
+    "numpy_version": "2.3.5",
+    "parity_control_rows": 79760,
+    "positives": 30,
+    "pretrained": false,
+    "source_feature_rows": 1994,
+    "torch_training_rows": 79760,
+    "torch_version": "2.10.0+cpu",
+    "width": 66
+  },
+  "objective": "Zero can become the developer of its own intelligence.",
+  "platform": {
+    "numpy": "2.3.5",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "torch": "2.10.0+cpu"
+  },
+  "private_audit_distributed": false,
+  "relational_summary": {
+    "cold_neural_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 241,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 576,
+        "relational_candidates": 31729
+      }
+    },
+    "fixed_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 256,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 0,
+        "relational_candidates": 36879
+      }
+    },
+    "geometry_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 256,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 576,
+        "relational_candidates": 30226
+      }
+    },
+    "native": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 32,
+        "relational_candidates": 4830
+      }
+    },
+    "random_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 236,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 576,
+        "relational_candidates": 29714
+      }
+    },
+    "trained_macro_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 245,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 244817,
+        "instructions": 991,
+        "mapping_cells": 0,
+        "ranking_rows": 608,
+        "relational_candidates": 32308
+      }
+    },
+    "trained_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 243,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 576,
+        "relational_candidates": 31982
+      }
+    },
+    "trained_sham_prefix": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 33,
+        "wrong": 0
+      },
+      "tasks": 32,
+      "work": {
+        "calls": 243,
+        "candidates": 256,
+        "examples": 1104,
+        "input_cells": 237377,
+        "instructions": 966,
+        "mapping_cells": 0,
+        "ranking_rows": 608,
+        "relational_candidates": 31982
+      }
+    }
+  },
+  "scope": "bounded engineering candidate; CCCF not demonstrated",
+  "source_episodes": 120,
+  "source_work": {
+    "candidates": 40970,
+    "examples": 41341,
+    "input_cells": 10932550,
+    "instructions": 82850,
+    "mapping_cells": 111952,
+    "ranking_rows": 0,
+    "relational_candidates": 0
+  },
+  "target_summary": {
+    "fixed_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 418,
+        "wrong": 0
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51370,
+        "input_cells": 22098981,
+        "instructions": 95067,
+        "mapping_cells": 294970,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "geometry_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 417,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51492,
+        "input_cells": 19821832,
+        "instructions": 98669,
+        "mapping_cells": 355677,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "macro_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 418,
+        "wrong": 0
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51367,
+        "input_cells": 22774572,
+        "instructions": 97478,
+        "mapping_cells": 306780,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "neural_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 417,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51374,
+        "input_cells": 20284292,
+        "instructions": 95523,
+        "mapping_cells": 214692,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "neural_macro_composition": {
+      "score": {
+        "correct": 0,
+        "exact_task": 0,
+        "withheld": 418,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51372,
+        "input_cells": 20985756,
+        "instructions": 98931,
+        "mapping_cells": 226130,
+        "ranking_rows": 136800,
+        "relational_candidates": 0
+      }
+    },
+    "primitive": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 418,
+        "wrong": 0
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 7200,
+        "examples": 7235,
+        "input_cells": 1628486,
+        "instructions": 6830,
+        "mapping_cells": 59001,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "random_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 417,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51345,
+        "input_cells": 20216931,
+        "instructions": 96325,
+        "mapping_cells": 162886,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "sham_composition": {
+      "score": {
+        "correct": 1,
+        "exact_task": 1,
+        "withheld": 418,
+        "wrong": 0
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51366,
+        "input_cells": 22528570,
+        "instructions": 96506,
+        "mapping_cells": 282967,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "untrained_neural": {
+      "score": {
+        "correct": 0,
+        "exact_task": 0,
+        "withheld": 418,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "candidates": 51200,
+        "examples": 51374,
+        "input_cells": 20568367,
+        "instructions": 98177,
+        "mapping_cells": 181437,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    }
+  },
+  "verification": {
+    "combined_unit_tests": 641,
+    "full_inherited_non_unit_matrix": "not rerun",
+    "full_public_campaign_replay": "byte-identical",
+    "hosted_ci": "not run",
+    "inherited_regression_before_changes": 618,
+    "local_cpu_ci_smoke": "passed",
+    "local_wheel_build_install_probe": "passed",
+    "new_focused_tests": 23,
+    "unit_test_exit_code": 0,
+    "v9_manifest_payloads_recoverable": 1086
+  },
+  "version": "10.0.0"
+}

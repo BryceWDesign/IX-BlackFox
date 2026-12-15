@@ -1,0 +1,9 @@
+Previous archive checksum, ZIP integrity and all 1343 manifest entries verified. No prior paths removed.
+Original BlackFox archive manifest: 894 entries rehashed; all paths retained.
+Original Zero historical manifest has 1263 declared entries; 191 runtime paths rehashed and byte-identical. Historical raw outputs not rehashed in this session.
+Python 3.11 AST compatibility: 805 source, test and example files parsed.
+Workflow YAML: 16 parsed (not remote execution).
+Version: 0.8.0.
+Final wheel source modules compared byte-for-byte with current sources: 4/4. Workflow YAML reparsed after addition of recovery-admission demo.
+Initial focused and regression failure was a newly written test assumption (channel selection cannot be fitted by a raw width-two table); corrected the test to use the explicitly requested raw-only decision-tree control for the successful-acquisition assertion. Product acceptance and original tests unchanged.
+Ruff/Mypy unavailable; earlier installation blocker retained from Session 1. No remote execution.
