@@ -1,0 +1,115 @@
+name: Wave 20 Governed Engineering Intelligence
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q tests/engineering tests/autonomy/test_wave20_handoff.py --junitxml=wave20-tests.xml
+      - run: python examples/wave20/run.py --output wave20-proof
+      - run: python examples/wave20/verify.py wave20-proof/proof.json
+      - run: python examples/wave20/campaign.py --output wave20-proof/campaign.json
+      - run: python examples/wave20/design_campaign.py --output wave20-proof/design-campaign.json
+      - run: python examples/wave20/verify_design_campaign.py wave20-proof/design-campaign.json
+      - run: python examples/wave20/development_campaign.py --output wave20-proof/development-campaign.json.gz
+      - run: python examples/wave20/verify_development.py wave20-proof/development-campaign.json.gz
+      - run: python examples/wave20/recovery_admission.py wave20-proof/development-campaign.json.gz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wave20-${{ matrix.os }}-${{ matrix.python }}
+          path: |
+            wave20-tests.xml
+            wave20-proof/proof.json
+            wave20-proof/campaign.json
+            wave20-proof/design-campaign.json
+            wave20-proof/development-campaign.json.gz
+          if-no-files-found: error
+  zero-regressions-and-neural:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -e ".[dev]" numpy==2.3.5
+      - run: python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pytest -q tests/engineering/test_neural.py
+      - run: python -m pytest -q tests
+        working-directory: research/ix-zero-v10
+  isolated-container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -e .
+      - run: docker build -f deployment/wave20/Dockerfile -t blackfox-cognitive-ci .
+      - name: Execute isolated learner and verify the returned candidate
+        run: |
+          image=$(docker image inspect --format '{{.Id}}' blackfox-cognitive-ci)
+          python examples/wave20/container_check.py "$image"
+  release-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify exact tracked release inventory
+        run: python scripts/audit_wave20_release.py --root . --tracked
+      - run: python -m pip install --upgrade pip setuptools wheel
+      - run: python -m pip install -e ".[dev]"
+      - name: Retain normal static quality gates
+        run: |
+          python -m ruff check .
+          python -m mypy src
+      - name: Independently replay retained release evidence
+        run: |
+          python examples/wave20/verify.py validation/wave20/proof.json
+          python examples/wave20/verify.py validation/wave20/continuation-proof.json
+          python examples/wave20/verify_design_campaign.py validation/wave20/session1-design-campaign.json
+          python examples/wave20/verify_development.py validation/wave20/session2-development-final.json.gz
+      - name: Build and audit release wheel
+        run: |
+          python -m pip wheel . --no-deps --no-build-isolation --wheel-dir release-wheel
+          python scripts/audit_wave20_wheel.py --root . --wheel release-wheel/ix_blackfox-0.8.0-py3-none-any.whl
+      - name: Test installed wheel in fresh environment
+        run: |
+          python -m venv "$RUNNER_TEMP/wave20-wheel-env"
+          "$RUNNER_TEMP/wave20-wheel-env/bin/python" -m pip install 'release-wheel/ix_blackfox-0.8.0-py3-none-any.whl[dev]'
+          "$RUNNER_TEMP/wave20-wheel-env/bin/python" -m pytest -q -o pythonpath= tests/engineering tests/autonomy/test_wave20_handoff.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave20-verified-wheel
+          path: release-wheel/*.whl
+          if-no-files-found: error

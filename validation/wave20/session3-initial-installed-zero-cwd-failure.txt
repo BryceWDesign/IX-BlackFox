@@ -1,0 +1,14 @@
+.F..                                                                     [100%]
+=================================== FAILURES ===================================
+____ CreativeReframeTests.test_frozen_selection_before_contents_and_worker _____
+
+self = <test_inventive.CreativeReframeTests testMethod=test_frozen_selection_before_contents_and_worker>
+
+    def test_frozen_selection_before_contents_and_worker(self):
+>       from tools.frozen_arc import selection,evaluate
+E       ModuleNotFoundError: No module named 'tools.frozen_arc'
+
+research/ix-zero-v10/tests/test_inventive.py:139: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED research/ix-zero-v10/tests/test_inventive.py::CreativeReframeTests::test_frozen_selection_before_contents_and_worker - ModuleNotFoundError: No module named 'tools.frozen_arc'
+1 failed, 3 passed in 4.49s

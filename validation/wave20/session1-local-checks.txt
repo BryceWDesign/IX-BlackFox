@@ -1,0 +1,7 @@
+Previous candidate: 1323 manifest entries verified; no previous tracked files removed.
+Original Zero runtime: 191 files byte-identical to original manifest.
+Python 3.11 grammar parse: 798 files.
+Workflow YAML parse: 16 files.
+These do not substitute for CI or execution on Windows/other Python versions.
+Original BlackFox source manifest: 894 entries verified, all original paths retained.
+Original Zero historical manifest: 1263 declared entries; raw historical files not rehashed in this session. The original Zero runtime was rehashed and byte-identical.

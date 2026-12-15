@@ -1,0 +1,50 @@
+{
+  "previous_candidate_sha256": "7a368e7b79cef4035fde1f2fdcdc082069ce94949c124d2c6152654d842fb561",
+  "previous_manifest_entries_verified": 1376,
+  "previous_files_removed": 0,
+  "original_blackfox_manifest_entries_verified": 894,
+  "original_zero_runtime_files_byte_identical": 191,
+  "modified_previous_files": [
+    "CHANGELOG.md",
+    "README.md",
+    "VALIDATION_REPORT.md",
+    "docs/wave20-cumulative-development.md",
+    "docs/wave20-development-contract.md",
+    "docs/wave20-hardening.md",
+    "src/ix_blackfox/autonomy/coordinator.py",
+    "src/ix_blackfox/engineering/container_worker.py",
+    "src/ix_blackfox/engineering/gate.py",
+    "src/ix_blackfox/engineering/registry.py",
+    "src/ix_blackfox/engineering/worker.py",
+    "tests/autonomy/test_wave20_handoff.py"
+  ],
+  "added_files": [
+    "docs/wave20-monitoring-security.md",
+    "src/ix_blackfox/engineering/bounded_process.py",
+    "src/ix_blackfox/engineering/monitoring.py",
+    "tests/engineering/test_bounded_process.py",
+    "tests/engineering/test_monitoring.py",
+    "validation/wave20/session3-bounded-worker-tests.txt",
+    "validation/wave20/session3-dispatch-concurrency-test.txt",
+    "validation/wave20/session3-full-regression.txt",
+    "validation/wave20/session3-initial-installed-zero-cwd-failure.txt",
+    "validation/wave20/session3-initial-monitor-tests.txt",
+    "validation/wave20/session3-initial-zero-import-failures.txt",
+    "validation/wave20/session3-installed-zero-corrected.txt",
+    "validation/wave20/session3-intermediate-full-regression.txt",
+    "validation/wave20/session3-interrupted-focused-run.txt",
+    "validation/wave20/session3-local-checks.txt",
+    "validation/wave20/session3-provenance.json",
+    "validation/wave20/session3-quality-install-blocker.txt",
+    "validation/wave20/session3-storage-tests.txt",
+    "validation/wave20/session3-wheel-build.txt",
+    "validation/wave20/session3-wheel-install.txt",
+    "validation/wave20/session3-wheel-tests.txt",
+    "validation/wave20/session3-zero-regression.txt"
+  ],
+  "wheel_sha256": "b35e9ff457ed771fe56bde8ef6de071093b6197b4bca941fe6a4530c79914a32",
+  "source_archives": {
+    "IX-BlackFox-main.zip": "0174de8682b3f726582644228b626170adce9bac98fb675d65519324730f4797",
+    "IX-Zero-v10.0.0(1).zip": "d7cb0d8ef09c933b8107c8c3f1b14b9a0e228d3ac24c108c004390c0b28ee4d3"
+  }
+}

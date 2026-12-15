@@ -1,0 +1,8 @@
+{
+  "admission_epoch": 1,
+  "advisory_correct": true,
+  "authorization": false,
+  "old_assessment_rejected": true,
+  "quarantine_epoch": 2,
+  "quarantine_survived_restart": true
+}

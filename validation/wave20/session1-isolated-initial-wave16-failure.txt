@@ -1,0 +1,16 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________ test_real_live_proof_artifacts_conform_to_schemas _______________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-23/test_real_live_proof_artifacts0')
+
+    def test_real_live_proof_artifacts_conform_to_schemas(tmp_path: Path) -> None:
+        root = Path(__file__).resolve().parents[2]
+        result = run_wave16_demo(tmp_path)
+>       assert result["passed"]
+E       assert False
+
+tests/authority_crypto/test_schema_artifacts.py:16: AssertionError
+=========================== short test summary info ============================
+FAILED tests/authority_crypto/test_schema_artifacts.py::test_real_live_proof_artifacts_conform_to_schemas - assert False
+1 failed in 3.22s

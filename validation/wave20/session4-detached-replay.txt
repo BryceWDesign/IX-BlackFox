@@ -1,0 +1,24 @@
+Run verify.py proof.json
+Verified demo signatures, exact snapshot bindings and reference/advisory replay. No external trust claim.
+Run verify.py continuation-proof.json
+Verified demo signatures, exact snapshot bindings and reference/advisory replay. No external trust claim.
+Run verify_design_campaign.py session1-design-campaign.json
+{
+  "control_design_correct": 144,
+  "control_heldout_correct": 813,
+  "design_scenarios": 144,
+  "domains": 3,
+  "heldout_points": 813,
+  "larger_budget_promoted": 3,
+  "regime_changes_rejected": 3,
+  "smaller_budget_promoted": 1,
+  "verified_designs": 3,
+  "zero_heldout_correct": 813
+}
+Run verify_development.py session2-development-final.json.gz
+{
+  "hybrid_assessment_checks": 2320,
+  "shifted_assessments_rejected": 2,
+  "trials": 2,
+  "zero_assessment_checks": 1296
+}

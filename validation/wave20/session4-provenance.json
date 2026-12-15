@@ -1,0 +1,45 @@
+{
+  "previous_candidate_sha256": "fe5a2f865329b102b453673f288784bdd25c7f883688c11a90d5e2df901feef4",
+  "previous_manifest_entries_verified": 1398,
+  "previous_files_removed": 0,
+  "original_blackfox_manifest_entries_verified": 894,
+  "original_zero_manifest_entries_verified": 1263,
+  "original_zero_runtime_files_byte_identical": 191,
+  "modified_previous_files": [
+    ".github/workflows/wave20-engineering-intelligence.yml",
+    ".gitignore",
+    "CHANGELOG.md",
+    "README.md",
+    "RELEASE_CONTENTS.md",
+    "VALIDATION_REPORT.md",
+    "docs/ROADMAP.md",
+    "docs/wave20-development-contract.md",
+    "docs/wave20-publication-review.md"
+  ],
+  "added_files": [
+    "docs/wave20-final-acceptance.md",
+    "examples/wave20/verify_design_campaign.py",
+    "scripts/audit_wave20_release.py",
+    "scripts/audit_wave20_wheel.py",
+    "tests/engineering/test_release_audit.py",
+    "validation/wave20/session4-detached-development-verification.txt",
+    "validation/wave20/session4-detached-replay.txt",
+    "validation/wave20/session4-final-wheel-build.txt",
+    "validation/wave20/session4-full-regression.txt",
+    "validation/wave20/session4-local-checks.txt",
+    "validation/wave20/session4-provenance.json",
+    "validation/wave20/session4-quality-install-blocker.txt",
+    "validation/wave20/session4-tested-wheel-build.txt",
+    "validation/wave20/session4-wheel-audit.txt",
+    "validation/wave20/session4-wheel-install.txt",
+    "validation/wave20/session4-wheel-tests.txt",
+    "validation/wave20/session4-zero-regression.txt"
+  ],
+  "tested_wheel_sha256": "a63e02f1b763cd6e9e4fdea25cf1b6c1ada970519b0ef908398001d92bac9868",
+  "final_wheel_sha256": "d3b9090d7dd0cf15a8a1fd43d1979bcbba9008674ca2736b67766e1873f5beff",
+  "wheel_payload_files_byte_identical": 502,
+  "source_archives": {
+    "IX-BlackFox-main.zip": "0174de8682b3f726582644228b626170adce9bac98fb675d65519324730f4797",
+    "IX-Zero-v10.0.0(1).zip": "d7cb0d8ef09c933b8107c8c3f1b14b9a0e228d3ac24c108c004390c0b28ee4d3"
+  }
+}

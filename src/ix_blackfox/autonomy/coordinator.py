@@ -183,6 +183,10 @@ class OperationCoordinator:
                 raise OperationError("Operation identifier is already reserved.", 409)
             if action in PROPOSALS:
                 state["verification"] = self.verification.proposal(gateway, db, plan, agent_id, action, proposal)
+            if self.config.cognitive_gate is not None and action == "propose-verification":
+                state["cognitive_policy"] = self.config.cognitive_gate.policy_digest
+            with self._cognitive_guard(state):
+                pass
             self.store.save(
                 db,
                 state,
@@ -196,6 +200,27 @@ class OperationCoordinator:
             "plan_digest": state["plan_digest"],
             **({"verification_digest": digest(state["verification"]["binding"])} if "verification" in state else {}),
         }
+
+    @contextmanager
+    def _cognitive_guard(self, state: dict[str, Any]) -> Iterator[None]:
+        gate = self.config.cognitive_gate
+        expected = state.get("cognitive_policy")
+        if expected is not None and (gate is None or expected != gate.policy_digest):
+            raise OperationError("Cognitive policy changed; operation cannot dispatch.", 409)
+        if gate is None:
+            yield
+            return
+        verification = state.get("verification", {}).get("binding")
+        if verification is None:
+            raise OperationError("Cognitive gate requires verified operation.", 409)
+        # Recovery is independently governed by Wave 19, even after revocation.
+        if verification["parent"] is not None:
+            yield
+            return
+        if expected != gate.policy_digest:
+            raise OperationError("Operation lacks the configured cognitive policy binding.", 409)
+        with gate.registry(create=False).operation_guard(state["plan"], verification["contract"]):
+            yield
 
     def _snapshot(self, gateway: LiveAuthorityGateway, state: dict[str, Any]) -> str:
         subjects: dict[str, str | None] = {}
@@ -220,6 +245,7 @@ class OperationCoordinator:
                 "facts_until": state["facts_until"],
                 "policy": self.config.policy_digest,
                 "routes": subjects,
+                **({"cognitive_policy": state["cognitive_policy"]} if "cognitive_policy" in state else {}),
                 **({"verification": digest(state["verification"]["binding"])} if "verification" in state else {}),
             }
         )
@@ -395,6 +421,8 @@ class OperationCoordinator:
         self, gateway: LiveAuthorityGateway, state: dict[str, Any], step_id: str
     ) -> tuple[dict[str, Any], dict[str, str]]:
         self._check_window(state)
+        with self._cognitive_guard(state):
+            pass
         if "verification" in state:
             self.verification.check_policy(gateway, state)
             if state["verification"]["failure"]:
@@ -653,10 +681,11 @@ class OperationCoordinator:
                 )
             self._check_window(state)
             state["steps"][step_id] = current
-            try:
-                yield
-            except Exception as exc:
-                failure = exc
+            with self._cognitive_guard(state):
+                try:
+                    yield
+                except Exception as exc:
+                    failure = exc
             attempt["phase"] = "attempted"
             self.store.save(db, state, "attempted", step_id=step_id, attempt=attempt)
         if failure is not None:

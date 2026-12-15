@@ -1,0 +1,11 @@
+**
+!src/
+!src/ix_blackfox/
+!src/ix_blackfox/**
+!src/ix_zero/
+!src/ix_zero/**
+!deployment/
+!deployment/wave20/
+!deployment/wave20/Dockerfile
+**/__pycache__/
+**/*.pyc

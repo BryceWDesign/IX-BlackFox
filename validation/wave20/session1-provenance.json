@@ -1,0 +1,44 @@
+{
+  "previous_candidate_sha256": "ccaec9668efa8414b0ce8127ba38b4d7fb1798b3acade7c8cb2f88aa996293e4",
+  "previous_manifest_entries_verified": 1323,
+  "previous_files_removed": 0,
+  "original_blackfox_manifest_entries_verified": 894,
+  "original_zero_runtime_files_byte_identical": 191,
+  "modified_previous_files": [
+    ".github/workflows/wave20-engineering-intelligence.yml",
+    "CHANGELOG.md",
+    "README.md",
+    "RELEASE_CONTENTS.md",
+    "VALIDATION_REPORT.md",
+    "docs/wave20-development-contract.md",
+    "docs/wave20-engineering-intelligence.md",
+    "docs/wave20-publication-review.md"
+  ],
+  "added_files": [
+    "docs/wave20-numeric-design.md",
+    "examples/wave20/design_campaign.py",
+    "src/ix_blackfox/engineering/design_campaign.py",
+    "src/ix_blackfox/engineering/representation.py",
+    "tests/engineering/test_representation.py",
+    "validation/wave20/session1-design-campaign.json",
+    "validation/wave20/session1-design-summary.txt",
+    "validation/wave20/session1-environment-note.txt",
+    "validation/wave20/session1-focused-tests.txt",
+    "validation/wave20/session1-full-regression.txt",
+    "validation/wave20/session1-initial-regression.txt",
+    "validation/wave20/session1-isolated-initial-wave16-failure.txt",
+    "validation/wave20/session1-local-checks.txt",
+    "validation/wave20/session1-mypy-command.txt",
+    "validation/wave20/session1-provenance.json",
+    "validation/wave20/session1-ruff-command.txt",
+    "validation/wave20/session1-static-install-blocker.txt",
+    "validation/wave20/session1-wheel-build.txt",
+    "validation/wave20/session1-wheel-install.txt",
+    "validation/wave20/session1-wheel-tests.txt"
+  ],
+  "wheel_sha256": "3d5a4242067e1808dbcd4b52676bb9796043478c51c949832019765458234fd0",
+  "source_archives": {
+    "IX-BlackFox-main.zip": "0174de8682b3f726582644228b626170adce9bac98fb675d65519324730f4797",
+    "IX-Zero-v10.0.0(1).zip": "d7cb0d8ef09c933b8107c8c3f1b14b9a0e228d3ac24c108c004390c0b28ee4d3"
+  }
+}

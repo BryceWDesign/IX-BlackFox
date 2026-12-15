@@ -1,0 +1,23 @@
+.F...                                                                    [100%]
+=================================== FAILURES ===================================
+_______________ test_round_validates_all_jobs_before_acquisition _______________
+
+    def test_round_validates_all_jobs_before_acquisition():
+        lab = CognitiveLab()
+        a = job('duplicate')
+        with pytest.raises(ValueError, match='duplicate episode'):
+            lab.acquire_round({'first': a, 'second': a})
+        assert lab.candidate()['payload']['events'] == []
+        with pytest.raises(ValueError, match='budget'):
+            job('bad', budget=True)
+        with pytest.raises(ValueError, match='bounds'):
+            develop(lab, {'first': lambda epoch: a}, max_rounds=0)
+        with pytest.raises(ValueError, match='labeled cohort'):
+            AcquisitionJob((Observation('unlabeled', (0, 0, 0)),), a.calibration)
+>       assert lab.acquire_round({'first': a})['first']['tool'] is not None
+E       assert None is not None
+
+tests/engineering/test_development.py:64: AssertionError
+=========================== short test summary info ============================
+FAILED tests/engineering/test_development.py::test_round_validates_all_jobs_before_acquisition - assert None is not None
+1 failed, 4 passed in 4.64s

@@ -55,3 +55,8 @@ logs/
 receipt-keys/
 *signing-key*.pem
 *.sigstore.json
+
+# Wave 20 generated proofs, wheels and local authority state
+/wave20-proof/
+/release-wheel/
+/wave20-tests.xml

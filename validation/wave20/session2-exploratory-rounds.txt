@@ -1,0 +1,7 @@
+plateau ['majority'] 8.273392077000608
+0 ['interlock', 'pair']
+{'pair': {'kind': 'table', 'features': [['call', 'c7271eaf58413ec61856fcd5f5ae00d7b402bd57b19566c49ea1a7ab74b8a20c', [0]], ['call', 'c7271eaf58413ec61856fcd5f5ae00d7b402bd57b19566c49ea1a7ab74b8a20c', [1]]], 'rows': [[[0, 0], 0], [[0, 1], 1], [[1, 0], 1], [[1, 1], 0]]}, 'triple': None, 'interlock': {'kind': 'table', 'features': [['call', 'c7271eaf58413ec61856fcd5f5ae00d7b402bd57b19566c49ea1a7ab74b8a20c', [0]], ['call', 'c7271eaf58413ec61856fcd5f5ae00d7b402bd57b19566c49ea1a7ab74b8a20c', [1]]], 'rows': [[[0, 0], 0], [[0, 1], 0], [[1, 0], 0], [[1, 1], 1]]}, 'majority': None}
+1 ['triple']
+{'triple': {'kind': 'table', 'features': [['call', '15a2499055acf5dea22f247da174679c66a7e35cf049b4bf3c9f47c2f526d163', [0, 1]], ['call', 'c7271eaf58413ec61856fcd5f5ae00d7b402bd57b19566c49ea1a7ab74b8a20c', [2]]], 'rows': [[[0, 0], 0], [[0, 1], 1], [[1, 0], 1], [[1, 1], 0]]}, 'majority': None}
+2 []
+{'majority': None}
